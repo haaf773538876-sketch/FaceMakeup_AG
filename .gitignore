@@ -1,0 +1,19 @@
+# Visual Studio / .NET build artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# Large pretrained model files (> 50 MB)
+# Place shape_predictor_68_face_landmarks.dat in FaceMakeupApp/Models/ before building.
+FaceMakeupApp/Models/*.dat
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
